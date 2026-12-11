@@ -105,4 +105,4 @@ where `t_diff = sqrt(t0² + (Δx/v)²)` and `w` includes obliquity and geometric
 
 ## License
 
-MIT License
+The current version is proprietary. See [LICENSE](LICENSE) for usage terms. Earlier versions retain their original license terms.

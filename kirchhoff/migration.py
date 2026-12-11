@@ -12,7 +12,7 @@ Implements:
   - Aperture control
 
 Author: Senior Geophysicist
-License: MIT
+License: Proprietary. See LICENSE.
 """
 
 import numpy as np
